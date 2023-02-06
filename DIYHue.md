@@ -1,7 +1,7 @@
 ## 
 The DIYHue web app requires to be bound to port 80 to sync with most apps / entertainment sync. Because Umbrel also binds to port 80, it's necessary to assign a second IP for DIYHue.
 
-This requires your setup to support [promiscuous mode](https://en.wikipedia.org/wiki/Promiscuous_mode) which may be difficult in nested visualised environments.
+This requires your setup to support [promiscuous mode](https://en.wikipedia.org/wiki/Promiscuous_mode) which may be difficult in nested virtualised environments.
 
 If installed successfully, DIYHue will be reachable both from the umbrel IP at port 8482 and a second configurable IP.
 
