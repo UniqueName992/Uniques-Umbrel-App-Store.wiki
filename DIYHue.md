@@ -8,7 +8,7 @@ If installed successfully, DIYHue will be reachable both from the umbrel IP at p
 ## Static IP Configuration
 When first installed the script will look for a file at `<umbrel root>/data/storage/conf/diyhue/net.json`. The default path is `~/umbrel/data/storage/conf/diyhue/net.json`.
 
-If this file does not exist when DIYHue is installed, the script will guess at probable values which may work with an IP of Umbrela IP + 12.
+If this file does not exist when DIYHue is installed, the script will guess at probable values which may work with an IP of Umbrela IP + 12, and generate the file with the guessed values.
 
 The file takes the following format:
 
