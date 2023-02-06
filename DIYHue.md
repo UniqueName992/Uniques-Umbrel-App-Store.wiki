@@ -23,8 +23,6 @@ The file takes the following format:
 
 These details must match your home network configuration. These can be queried by using `ip a` and `ip route` in terminal and checked. Choose a new IP which is spare and valid for your network.
 
-The new IP will be shown in the username field on the store page.
-
 ## Syncing with other Umbrel Apps (e.g. Home Assistant)
 You must use the normal Umbrel IP and Port 8482 to talk to any other services running on the same machine. This is due to security hardening at the kernel level.
 
