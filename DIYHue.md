@@ -27,7 +27,7 @@ These details must match your home network configuration. These can be queried b
 You must use the normal Umbrel IP and Port 8482 to talk to any other services running on the same machine. This is due to security hardening at the kernel level.
 
 ## My phone app / TV won't sync!
-Make sure you are using the second IP given in the username field. IF this doesn't work try configuring a different known spare IP address. and ensuring it's pingable.
+Make sure you are using the second IP. IF this doesn't work try configuring a different known spare IP address. and ensuring it's pingable.
 
 ## The app says the hub needs an update!
 Update the software version and API version on the bridge page of the web UI. See link on that page for the latest values.
